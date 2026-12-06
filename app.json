@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "CouponX",
+    "slug": "couponx-mobile",
+    "scheme": "couponxmobile",
+    "version": "1.0.1",
+    "newArchEnabled": false,
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon-v2.png",
+    "splash": {
+      "image": "./assets/splash-v2.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CouponX to access your photos for coupon and profile image uploads.",
+          "cameraPermission": "Allow CouponX to use your camera for coupon and profile image capture."
+        }
+      ],
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-status-bar"
+    ],
+    "android": {
+      "package": "com.couponx.app",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon-v2.png",
+        "backgroundColor": "#16a34a"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.couponx.app",
+      "buildNumber": "2"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5423bbec-cf5d-40af-8e12-02021e2d869d"
+      }
+    }
+  }
+}
